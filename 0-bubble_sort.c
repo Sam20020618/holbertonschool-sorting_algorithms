@@ -12,18 +12,22 @@ size_t i;
 size_t j;
 int hold;
 
-for (i = 0; i < size; i++)
+if (array == NULL || size < 2)
 {
-for (j = 0; j < size; j++)
-{
-if (array[i] > array[j])
-{
-hold = array[j];
-array[j] = array[i];
-array[i] = hold;
 return;
 }
-}
+
+for (i = 0; i < size - 1; i++)
+{
+for (j = 0; j < size - i - 1; j++)
+{
+if (array[j] > array[j + 1])
+{
+hold = array[j];
+array[j] = array[j + 1];
+array[j + 1] = hold;
 print_array(array, size);
+}
+}
 }
 }
