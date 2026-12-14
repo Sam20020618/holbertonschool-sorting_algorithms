@@ -3,7 +3,7 @@
 /**
  * bubble_sort - Sort array out in bubble sort algorithm
  * @array: The array
- * @f: The size of the array
+ * @size: The size of the array
  */
 
 void bubble_sort(int *array, size_t size)
