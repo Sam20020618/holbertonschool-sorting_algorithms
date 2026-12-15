@@ -11,7 +11,7 @@ void selection_sort(int *array, size_t size)
 size_t i;
 size_t j;
 int hold;
-int index;
+size_t index;
 if (array == NULL || size < 2)
 {
 return;
