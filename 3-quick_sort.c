@@ -69,7 +69,7 @@ quick_sort_recursive(array, size, idx + 1, high);
 }
 
 /**
- * insertion_sort_list - Sort list out in quick sort algorithm
+ * quick_sort - Sort list out in quick sort algorithm
  * @array: The array
  * @size: The size of the array
  */
