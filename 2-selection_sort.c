@@ -22,7 +22,7 @@ for (i = 0; i < size - 1; i++)
 index = i;
 for (j = i + 1; j < size; j++)
 {
-if (array[index] > array[index])
+if (array[index] > array[j])
 {
 index = j;
 }
