@@ -2,8 +2,7 @@
 
 /**
  * insertion_sort_list - Sort list out in insertion sort algorithm
- * @array: The array
- * @size: The size of the array
+ * @list: The list
  */
 
 void insertion_sort_list(listint_t **list)
@@ -20,7 +19,7 @@ while (current != NULL)
 {
 next = current->next;
 prev = current->prev;
-if (prev != NULL && prev->n > current->n)
+while (prev != NULL && prev->n > current->n)
 {
 if (prev->prev != NULL)
 {
@@ -34,10 +33,10 @@ if (current->next != NULL)
 {
 current->next->prev = prev;
 }
-current->next = prev->next;
-prev->prev = current->next;
-prev->next = current;
-current->prev = prev;
+prev->next = current->next;
+current->prev = prev->prev;
+current->next = prev;
+prev->prev = current;
 
 print_list(*list);
 prev = current->prev;
