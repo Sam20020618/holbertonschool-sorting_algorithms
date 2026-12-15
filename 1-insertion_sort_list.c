@@ -20,7 +20,7 @@ while (current != NULL)
 {
 next = current->next;
 prev = current->prev;
-if (insert != NULL && insert->n > current->n)
+if (prev != NULL && prev->n > current->n)
 {
 if (prev->prev != NULL)
 {
