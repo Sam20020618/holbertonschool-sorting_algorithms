@@ -24,8 +24,8 @@ while (prev != NULL && prev->n > current->n)
 if (prev->prev != NULL)
 {
 prev->prev->next = current;
-} 
-else 
+}
+else
 {
 *list = current;
 }
