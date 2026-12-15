@@ -19,16 +19,20 @@ return;
 
 for (i = 0; i < size - 1; i++)
 {
-for (j = 0; j < size - 1; j++)
+index = i;
+for (j = i + 1; j < size; j++)
 {
-if (array[i] > array[j])
+if (array[index] > array[index])
 {
-index = j + 1;
+index = j;
 }
 }
+if (index != i)
+{
 hold = array[i];
 array[i] = array[index];
 array[index] = hold;
 print_array(array, size);
+}
 }
 }
