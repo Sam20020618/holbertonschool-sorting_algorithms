@@ -1,14 +1,14 @@
 #include "sort.h"
 
 /**
- * swap_ints - Swaps two numbers in an array and prints the array
+ * swap_num - Swaps two numbers in an array and prints the array
  *
  * @array: The full array being sorted
  * @size: Total size of the array
  * @a: Pointer to the first integer
  * @b: Pointer to the second integer
  */
-void swap_ints(int *array, size_t size, int *a, int *b)
+void swap_num(int *array, size_t size, int *a, int *b)
 {
 int tmp; 
 if (*a != *b)
