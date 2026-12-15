@@ -26,9 +26,9 @@ if (array[j] > array[j + 1])
 index = j + 1;
 }
 }
-hold = array[j];
-array[j] = array[j + 1];
-array[j + 1] = hold;
+hold = array[i];
+array[i] = array[index];
+array[index] = hold;
 print_array(array, size);
 }
 }
