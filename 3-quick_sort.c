@@ -10,7 +10,7 @@
  */
 void swap_num(int *array, size_t size, int *a, int *b)
 {
-int tmp; 
+int tmp;
 if (*a != *b)
 {
 tmp = *a;
@@ -28,6 +28,8 @@ print_array(array, size);
  * @size: Total size of the array
  * @low: Starting index of the partition
  * @high: Ending index of the partition
+ *
+ * Return: i
  */
 int lomuto_partition(int *array, size_t size, int low, int high)
 {
